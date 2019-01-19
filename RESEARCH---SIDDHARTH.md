@@ -15,8 +15,11 @@ METADATA OF YAMAHA AUGMENTED REALITY
 11.	https://www.yamaha-motor-india.com/motorcycle-saluto-rx.html
  ## THERE ARE SOME SPORT CATEGORIES
 1.) YZF-R1
+
 https://www.yamaha-motor-india.com/motorcycle-yzf-r1.html
-1.) MT-09
+
+2.) MT-09
+
 https://www.yamaha-motor-india.com/motorcycle-mt09.html 
 
 _THESE LINKS DIRECTLY REDIRECT TO YAMAHA SITE THAT CURRENTLY SELLS_
