@@ -1,5 +1,7 @@
 METADATA OF YAMAHA AUGMENTED REALITY
-# LIST OF BIKES THAT PICTURES ARE NEEDED ## **(THESE ARE NORMAL BIKES)**
+# LIST OF BIKES THAT PICTURES ARE NEEDED ##
+
+ **(THESE ARE NORMAL BIKES)**
 1.	https://www.yamaha-motor-india.com/motorcycle-yzf-r15v3.html
 2.	https://www.yamaha-motor-india.com/motorcycle-yzf-r3.html
 3.	https://www.yamaha-motor-india.com/motorcycle-fazer25.html
