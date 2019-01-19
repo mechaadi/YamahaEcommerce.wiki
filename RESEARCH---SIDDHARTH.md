@@ -29,106 +29,105 @@ https://www.yamaha-motor-india.com/motorcycle-mt09.html
 11.	https://www.yamaha-motor-india.com/downloads/brochure/saluto-rx.pdf
 ### SPORT BIKE SPECS
 **1.) YAHAMA YZF R1**
-Engine type	   liquid-cooled, 4-stroke, DOHC, forward-inclined parallel 4-cylinder, 4-valves
+**Engine type**	   liquid-cooled, 4-stroke, DOHC, forward-inclined parallel 4-cylinder, 4-valves
 ***
 
-Displacement	   998 cc
-
-***
-
-Bore & Stroke	79.0 mm x 50.9 mm
+**Displacement**	   998 cc
 
 ***
 
-Compression ratio	13.0 : 1
+**Bore & Stroke**	79.0 mm x 50.9 mm
 
 ***
 
-Maximum power		147.1 kW (200.0PS) @ 13,500 rpm
+**Compression ratio**	13.0 : 1
 
 ***
 
-Maximum torque		112.4 Nm (11.5 kg-m) @ 11,500 rpm
+**Maximum power**		147.1 kW (200.0PS) @ 13,500 rpm
 
 ***
 
-Lubrication system	Wet sump
+**Maximum torque	**	112.4 Nm (11.5 kg-m) @ 11,500 rpm
 
 ***
 
-Clutch type		Wet, Multiple Dics
+**Lubrication system**	Wet sump
+
+***
+**Disclutch type	**	Wet, Multiple Dics
 
 ***
 
-Carburettor	        Fuel Injection
+**Carburettor**	        Fuel Injection
 
 ***
 
-Ignition system		TCI(digital)
+**Ignition system	**	TCI(digital)
 
 ***
 
-Starter system		Electric
+**Starter system**		Electric
 
 ***
 
-Transmission system		Constant Mesh, 6-speed
+**Transmission system**		Constant Mesh, 6-speed
 
 ***
 
-Final transmission		Chain
+**Final transmission**		Chain
 
 ***
 
 
 
 **2.) YAHAMA R1**
-Engine type	        3-Cylinder, liquid-cooled, 4-stroke, DOHC, 4-valves
+**Engine type**	        3-Cylinder, liquid-cooled, 4-stroke, DOHC, 4-valves
 
 ***
 
-Displacement	        847 cc
+**Displacement**	        847 cc
 
 ***
 
-Bore & Stroke	        78.0 mm x 59.1 mm
+**Bore & Stroke**	        78.0 mm x 59.1 mm
 
 ***
 
-Compression ratio	11.5 : 1
+**Compression ratio**	11.5 : 1
 
 ***
 
-Maximum power	        84.6 kW (115PS) @ 10,000 rpm
+**Maximum power**	        84.6 kW (115PS) @ 10,000 rpm
 
 ***
 
-Maximum torque	        87.5 Nm (8.9 kg-m) @ 8,500 rpm
+**Maximum torque	**        87.5 Nm (8.9 kg-m) @ 8,500 rpm
 
 ***
 
-Lubrication system	Wet sump
+**Lubrication system**	Wet sump
 
 ***
 
-Clutch Type	        Wet, Multiple Disc
+**Clutch Type**	        Wet, Multiple Disc
 
 ***
 
-Carburettor	        Fuel Injection
+**Carburettor**	        Fuel Injection
 
 ***
 
-Ignition system	TCI
-Starter system		Electric
+**Ignition system	TCI**
+**Starter system**		Electric
 
 ***
 
-Transmission system	Constant Mesh, 6-speed
+**Transmission system**	Constant Mesh, 6-speed
 
 ***
 
-Final transmission	Chain
+**Final transmission**	Chain
 
 ***
 
