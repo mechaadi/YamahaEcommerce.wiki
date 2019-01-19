@@ -16,7 +16,7 @@ METADATA OF YAMAHA AUGMENTED REALITY
  ## THERE ARE SOME SPORT CATEGORIES
 https://www.yamaha-motor-india.com/motorcycle-yzf-r1.html
 https://www.yamaha-motor-india.com/motorcycle-mt09.html 
-**THESE LINKS DIRECTLY REDIRECT TO YAMAHA SITE THAT CURRENTLY SELLS **
+_THESE LINKS DIRECTLY REDIRECT TO YAMAHA SITE THAT CURRENTLY SELLS_
  SPECIFICATIONS OF ABOVE BIKES ARE DIRECTLY LINKED BELOW IN A FORM OF PDF DESCRIBING THE TECHNICAL SPECS 
 1.	https://www.yamaha-motor-india.com/downloads/brochure/r15v3.pdf
 2.	https://www.yamaha-motor-india.com/downloads/brochure/r3.pdf
