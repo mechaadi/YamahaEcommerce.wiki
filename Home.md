@@ -1,2 +1,13 @@
 # THE IDEA
 We are using AR Core to create an app to simulate augmented reality. The idea is to create  QR codes of different bike models(we need all the bike details from Yamaha) and apart  from QR codes we can also use 2D images(like posters) of bikes, the users are required to  scan the QR code or the image and after that the app will process the data and will display  the bike model in a 3D view(Augmented reality). It’s not just a 3D view, the users can  interact with the bike model, like they can tap on the wheels to see it’s features and can  zoom with their fingers on specific parts of the bike to see it in a more detailed manner,  i.e., the users can see an exploded view or an open view of what is inside the engine(parts  like piston inside the engine etc.). We have some soft buttons in the app with which the  users can change the color of the bike or customize it as per their requirements. We are  connecting this app with firebase so that we can upload new data from YAHAMA MOTORS  without updating the app(EVERYTHING IS IN REAL TIME). We can send push notification to  the users to keep them updated with what’s happening.
+
+
+# HOW IT WORKS??
+We are using Blender (a 3D modelling open source software) to create 3D models of bikes  offered by YAMAHA, after creating the models in Blender we are exporting the model in .obj  format with .mtl file(for materials and textures). Now, using Android studio we will import the  model and material files using sceneform plugin inside the sampledata folder and will add  the assets block to our gradle file to sync it again.
+
+Now, to show the bike model in the app in a 3D view we will be using ARFragment  provided by ArCore(Open source initiative by google), we will create an anchor and a parent  node to attach the bike model to the mobile screen. We are using a function  ”setOnTapArPlaneListener” to listen the touch events on the ARFragment and do the required  actions like zooming the model, rotate it, to see a exploded view and much more.
+
+We are using firebase real-time database to store other details like price of the bike,  YouTube video link of the bike, bike’s metadata etc. Why we are using firebase database?  Firebase provides a real-time database which means if there is some price drop in the bike  model then we can change the price accordingly in real-time (within seconds) and display the  new price to the users using a push notification without the need to update the app. We have  a chat feature in the app where users can talk to agents of Yamaha to discuss EMI options, if  available.
+
+# THE USE CASE
+![use case picture](https://firebasestorage.googleapis.com/v0/b/fir-2-83e2c.appspot.com/o/Untitled-3.png?alt=media&token=9ba70b57-c79c-4b30-9687-b662c2e63297)
