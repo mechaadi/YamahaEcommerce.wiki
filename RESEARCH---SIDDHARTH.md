@@ -57,7 +57,7 @@ https://www.yamaha-motor-india.com/motorcycle-mt09.html
 **Lubrication system**	Wet sump
 
 ***
-**Disclutch type	**	Wet, Multiple Dics
+**Disclutch type**	Wet, Multiple Dics
 
 ***
 
