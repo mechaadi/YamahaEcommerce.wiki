@@ -138,12 +138,12 @@ SPECS OF THEM ARE THERE SO PLEASE DECIDE THE BIKE AS PER THE USER CHOICE
 DATA FROM -- https://www.yamaha-motor-india.com/ 
 
 ### REFERENCE IMAGES THAT WILL BE USED IN DETECTION ARE:-
-**1. YZF R15**
+### **1. YZF R15**
  https://drive.google.com/drive/folders/1Dq6Tva-VPf-CO83AR4yQ8jB_1TDIwdev?usp=sharing
 
-**2. FZ35**
+### **2. FZ35**
  https://drive.google.com/open?id=1nDVEPK_afhVsPx8zLo_MxMFma_yo1WYJ
 
-**3. FAZER 25** 
+### **3. FAZER 25** 
  https://drive.google.com/drive/folders/1LMxP4x7ZFLz3Vj3ftCVGDCwXCpXWe_Lt?usp=sharing
 
