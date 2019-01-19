@@ -30,7 +30,7 @@ https://www.yamaha-motor-india.com/motorcycle-mt09.html
 10.	https://www.yamaha-motor-india.com/downloads/brochure/saluto.pdf
 11.	https://www.yamaha-motor-india.com/downloads/brochure/saluto-rx.pdf
 ### SPORT BIKE SPECS
-**1.) YAHAMA YZF R1**
+### **1.) YAHAMA YZF R1**
 **Engine type**	   liquid-cooled, 4-stroke, DOHC, forward-inclined parallel 4-cylinder, 4-valves
 ***
 
@@ -83,7 +83,7 @@ https://www.yamaha-motor-india.com/motorcycle-mt09.html
 
 
 
-**2.) YAHAMA R1**
+### **2.) YAHAMA R1**
 **Engine type**	        3-Cylinder, liquid-cooled, 4-stroke, DOHC, 4-valves
 
 ***
