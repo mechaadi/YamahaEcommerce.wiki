@@ -50,7 +50,7 @@ https://www.yamaha-motor-india.com/motorcycle-mt09.html
 
 ***
 
-**Maximum torque	**	112.4 Nm (11.5 kg-m) @ 11,500 rpm
+**Maximum torque**	112.4 Nm (11.5 kg-m) @ 11,500 rpm
 
 ***
 
