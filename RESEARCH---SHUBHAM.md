@@ -802,99 +802,194 @@
   12.8 N.m (1.3 kg f.m) / 6000 rpm
 
 * Starting method
-•	Electric
-Lubrication type
-•	Force-feed lubrication, wet sump
-Fuel Supply
-•	Fuel injection
-Clutch type
-•	Wet, multiple-disc
-Transmission type
-•	Constant mesh 5-speed
-Gear ratio
-•	1st=2.714 2nd=1.789 3rd=1.318 4th=1.045 5th=0.875
-Cylinder layout
-•	Single Cylinder
-Battery
-•	12V, 4.0AH (10H), Sealed type
-DIMENSIONS
-Overall Length x Width x Height
-•	2,073mm x 770mm x 1,030mm
-Seat height
-•	790 mm
-Wheelbase
-•	1,330 mm
-Minimum ground clearance
-•	160 mm
-Kerb weight
-•	132 kg
-Fuel tank volume
-•	12L
-CHASIS
-Frame type
-•	Diamond
-Suspension (front/rear)
-•	Telescopic / Swignarm
-Brake type(front/rear)
-•	Disc/Drum
-Tire size (front)
-•	100/80-17M/C (52P)NYLOGRIP ZAPPER-FX1
-Tire size (rear)
-•	140/60-R17M/C (63P)revz-Y(Tubeless)
-Headlight
-•	12 V, 35/35W
-Turn signal light(front/rear)
-•	12V,10WÃ—2 / 12V,10WÃ—2
-SZ-RR V 2.0 Specifications
-ENGINE
-Engine type
-•	Air cooled, 4-stroke, SOHC, 2-valve
-Displacement
-•	149cc
-Maximum output
-•	12.1PS / 7500 rpm
-Maximum torque
-•	12.8 Nm / 6000 rpm
-Starting method
-•	Electric / Kick
-Lubrication type
-•	Wet Sump
-Fuel supply
-•	Carburettor
-Clutch type
-•	Wet, multiple-disc
-Transmission type
-•	Constant Mesh 5-speed
-Cylinder layout
-•	Single cylinder
-Battery
-•	12V, 5AH (10H)
-DIMENSIONS
-Overall Dimension
-•	2050 X 760 X 1100 mm
-Seat height
-•	800 mm
-Wheelbase
-•	1,320 mm
-Minimum ground clearance
-•	165 mm
-Weight
-•	134 kg (With full fuel and oil)
-Fuel tank volume
-•	14L
-CHASSIS
-Frame type
-•	Diamond
-Suspension (front/rear)
-•	Telescopic / Swingarm
-Brake type(front/rear)
-•	Hydraulic Disc / Drum
-Tire size (front)
-•	2.75-17M/C 41P
-Tire size (rear)
-•	100/90-17M/C 55P (Tubeless)
-Headlight
-•	12V, 35 / 35W x 1
+
+  Electric
+
+* Lubrication type
+  
+  Force-feed lubrication, wet sump
+* Fuel Supply
+
+  Fuel injection
+
+* Clutch type
+
+  Wet, multiple-disc
+
+* Transmission type
+
+  Constant mesh 5-speed
+
+* Gear ratio
+
+  1st=2.714 2nd=1.789 3rd=1.318 4th=1.045 5th=0.875
+
+* Cylinder layout
+
+  Single Cylinder
+
+* Battery
+
+  12V, 4.0AH (10H), Sealed type
+
+### DIMENSIONS
+
+* Overall Length x Width x Height
+
+  2,073mm x 770mm x 1,030mm
+
+* Seat height
+ 
+  790 mm
+
+* Wheelbase
+
+  1,330 mm
+
+* Minimum ground clearance
+
+  160 mm
+
+* Kerb weight
+
+  132 kg
+
+* Fuel tank volume
+
+  12L
+
+### CHASIS
+
+* Frame type
+
+  Diamond
+
+* Suspension (front/rear)
+
+
+  Telescopic / Swignarm
+
+* Brake type(front/rear)
+
+  Disc/Drum
+ 
+* Tire size (front)
+
+  100/80-17M/C (52P)NYLOGRIP ZAPPER-FX1
+
+* Tire size (rear)
+
+  140/60-R17M/C (63P)revz-Y(Tubeless)
+
+* Headlight
+
+  12 V, 35/35W
+
+* Turn signal light(front/rear)
+
+  12V,10WÃ—2 / 12V,10WÃ—2
+
+## SZ-RR V 2.0 Specifications
+
+### ENGINE
+
+* Engine type
+
+  Air cooled, 4-stroke, SOHC, 2-valve
+
+* Displacement
+
+  149cc
+
+* Maximum output
+
+
+  12.1PS / 7500 rpm
+
+* Maximum torque
+
+  12.8 Nm / 6000 rpm
+
+* Starting method
+
+  Electric / Kick
+
+* Lubrication type
+
+  Wet Sump
+
+* Fuel supply
+
+  Carburettor
+
+* Clutch type
+
+  Wet, multiple-disc
+
+* Transmission type
+
+  Constant Mesh 5-speed
+
+* Cylinder layout
+
+  Single cylinder
+
+* Battery
+
+  12V, 5AH (10H)
+
+### DIMENSIONS
+
+* Overall Dimension
+
+  2050 X 760 X 1100 mm
+
+* Seat height
+
+  800 mm
+
+* Wheelbase
+
+  1,320 mm
+
+* Minimum ground clearance
+
+  165 mm
+
+* Weight
+
+  134 kg (With full fuel and oil)
+
+* Fuel tank volume
+
+  14L
+
+### CHASSIS
+
+* Frame type
+
+  Diamond
+
+* Suspension (front/rear)
+
+  Telescopic / Swingarm
+
+* Brake type(front/rear)
+
+  Hydraulic Disc / Drum
+
+* Tire size (front)
+
+  2.75-17M/C 41P
+
+* Tire size (rear)
+
+  100/90-17M/C 55P (Tubeless)
+
+* Headlight
+
+  12V, 35 / 35W x 1
+
 Saluto 125 Specifications
 ENGINE
 •	Engine type
