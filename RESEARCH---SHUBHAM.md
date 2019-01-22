@@ -1,5 +1,7 @@
 ## YZF R3 Specifications
+
 ### ENGINE
+
 * Engine type
 
   Liquid cooled, 4-stroke, DOHC, 4-valve
@@ -709,54 +711,97 @@
   12V, 4.0AH (10H), Sealed type
 
 ### DIMENSIONS
-Overall Length X Width X Height
-•	FZS-FI (Rear Disc Brake) 2,060mm X 770mm X 1,050mm
-•	FZS-FI 2,073mm X 770mm X 1,050mm
-Seat height
-•	790 mm
-Wheelbase
-•	1,330 mm
-Minimum ground clearance
-•	160 mm
-Kerb weight
-•	FZS-FI (Rear Disc Brake) 133 kg
-•	FZS-FI 132 kg
-Fuel tank volume
-•	12L
-CHASIS
-Frame type
-•	Diamond
-Suspension (front/rear)
-•	Telescopic / Swingarm
-Brake type(front/rear) FZS-FI
-•	Disc/Drum
-Brake type(front/rear) FZS-FI Rear Disc Brake
-•	Disc/Disc
-Tire size (front)
-•	100/80-17M/C (52P) MRF/NYLOGRIP ZAPPER-FX1 (Tubeless)
-•	CEAT/ZOOM PLUS F (Tubeless)
-Tire size (rear)
-•	140/60-R17M/C (63P) MRF/revz-Y (Tubeless)
-•	CEAT/ZOOM RAD (Tubeless)
-Headlight
-•	12 V, 35/35W
-Turn signal light(front/rear)
-•	12V,10W×2 / 12V,10W×2
-FZ-FI Specifications
-ENGINE
-Engine type
-•	Air cooled, 4-stroke, SOHC, 2-valve
-Displacement
-•	149cc
-Bore & Stroke
-•	57.3mm x 57.9mm
-Compression ratio
-•	9.5:1
-Maximum output
-•	9.7 kW (13.2PS) / 8000 rpm
-Maximum torque
-•	12.8 N.m (1.3 kg f.m) / 6000 rpm
-Starting method
+
+* Overall Length X Width X Height
+  
+  FZS-FI (Rear Disc Brake) 2,060mm X 770mm X 1,050mm
+  FZS-FI 2,073mm X 770mm X 1,050mm
+
+* Seat height
+
+  790 mm
+
+* Wheelbase
+
+  1,330 mm
+
+* Minimum ground clearance
+
+  160 mm
+
+* Kerb weight
+
+  FZS-FI (Rear Disc Brake) 133 kg
+  FZS-FI 132 kg
+
+* Fuel tank volume
+
+  12L
+
+### CHASIS
+
+* Frame type
+
+  Diamond
+
+* Suspension (front/rear)
+
+  Telescopic / Swingarm
+
+* Brake type(front/rear) FZS-FI
+
+  Disc/Drum
+
+* Brake type(front/rear) FZS-FI Rear Disc Brake
+
+  Disc/Disc
+
+* Tire size (front)
+
+  100/80-17M/C (52P) MRF/NYLOGRIP ZAPPER-FX1 (Tubeless)
+  CEAT/ZOOM PLUS F (Tubeless)
+
+* Tire size (rear)
+
+  140/60-R17M/C (63P) MRF/revz-Y (Tubeless)
+  CEAT/ZOOM RAD (Tubeless)
+
+* Headlight
+
+  12 V, 35/35W
+
+* Turn signal light(front/rear)
+
+  12V,10W×2 / 12V,10W×2
+
+## FZ-FI Specifications
+
+### ENGINE
+
+* Engine type
+
+  Air cooled, 4-stroke, SOHC, 2-valve
+
+* Displacement
+
+  149cc
+
+* Bore & Stroke
+
+  57.3mm x 57.9mm
+
+* Compression ratio
+
+  9.5:1
+* Maximum output
+
+  9.7 kW (13.2PS) / 8000 rpm
+
+* Maximum torque
+
+  12.8 N.m (1.3 kg f.m) / 6000 rpm
+
+* Starting method
 •	Electric
 Lubrication type
 •	Force-feed lubrication, wet sump
