@@ -990,65 +990,121 @@
 
   12V, 35 / 35W x 1
 
-Saluto 125 Specifications
-ENGINE
-•	Engine type
-•	Air cooled, 4-stroke, SOHC, 2-valve
-•	Displacement
-•	125cc
-•	Bore & Stroke
-•	52.4mm x 57.9mm
-•	Compression ratio
-•	10.0:1
-•	Maximum Horse Power
-•	6.1kW(8.3PS)/7000r/min
-•	Maximum torque
-•	10.1N・m(1.0kgf・m)/4500r/min
-•	Starting System
-•	Electric start & Kick start
-•	Lubrication
-•	Wet Sump
-•	Cylinder layout
-•	Single cylinder
-•	Clutch type
-•	Wet, multiple-disc
-•	Ignition system type
-•	CDI (capacitor discharge ignition)
-•	Carburetor Type/Fuel supply
-•	Carburetor
-•	Battery
-•	AB5L-B / 12MX5L-B, 12V, 5.0 Ah (10HR)
-•	Headlight
-•	Halogen bulb 12V,35/35W x 1
-•	Primary / Secondary Reduction ratio
-•	3.409 (75/22) / 3.214 (45/14)
-•	Transmission type
-•	Constant mesh, 4-speed
-•	Caster angle / Trail
-•	26 degree / 91mm
-DIMENSIONS
-•	Saluto-Diskbrake
-•	Overall Length × Width × Height
-•	2,035mm x 730mm x 1,095mm
-•	Curb Weight
-•	114kg
-•	Wheelbase
-•	1,265 mm
-•	Minimum ground clearance
-•	180 mm
-•	Fuel tank capacity
-•	7.6L
-•	Engine oil capacity
-•	1.10L
-•	Seat height
-•	805 mm
-•	Saluto
-•	Overall Length × Width × Height
-•	2,035mm x 710mm x 1,080mm
-•	Curb Weight
-•	114kg
-•	Wheelbase
-•	1,265 mm
+## Saluto 125 Specifications
+
+### ENGINE
+
+* Engine type
+
+  Air cooled, 4-stroke, SOHC, 2-valve
+
+* Displacement
+
+  125cc
+
+* Bore & Stroke
+
+  52.4mm x 57.9mm
+
+* Compression ratio
+
+  10.0:1
+
+* Maximum Horse Power
+
+  6.1kW(8.3PS)/7000r/min
+
+* Maximum torque
+
+  10.1N・m(1.0kgf・m)/4500r/min
+
+* Starting System
+
+  Electric start & Kick start
+
+* Lubrication
+
+  Wet Sump
+
+* Cylinder layout
+
+  Single cylinder
+
+* Clutch type
+
+  Wet, multiple-disc
+
+* Ignition system type
+
+  CDI (capacitor discharge ignition)
+
+* Carburetor Type/Fuel supply
+
+  Carburetor
+
+* Battery
+
+  AB5L-B / 12MX5L-B, 12V, 5.0 Ah (10HR)
+
+* Headlight
+
+  Halogen bulb 12V,35/35W x 1
+
+* Primary / Secondary Reduction ratio
+
+  3.409 (75/22) / 3.214 (45/14)
+
+* Transmission type
+
+  Constant mesh, 4-speed
+
+* Caster angle / Trail
+
+  26 degree / 91mm
+
+### DIMENSIONS
+
+
+* Overall Length × Width × Height
+
+  2,035mm x 730mm x 1,095mm
+
+* Curb Weight
+
+  114kg
+
+* Wheelbase
+
+  1,265 mm
+
+* Minimum ground clearance
+
+  180 mm
+
+* Fuel tank capacity
+
+  7.6L
+
+* Engine oil capacity
+
+  1.10L
+
+* Seat height
+
+  805 mm
+
+* Overall Length × Width × Height
+
+  2,035mm x 710mm x 1,080mm
+
+* Curb Weight
+
+  114kg
+
+* Wheelbase
+
+  1,265 mm
+
 •	Minimum ground clearance
 •	180 mm
 •	Fuel tank capacity
