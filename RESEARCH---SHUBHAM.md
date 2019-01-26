@@ -1105,18 +1105,29 @@
 
   1,265 mm
 
-•	Minimum ground clearance
-•	180 mm
-•	Fuel tank capacity
-•	7.6L
-•	Engine oil capacity
-•	1.10L
-•	Seat height
-•	805 mm
-CHASSIS
-Frame type
-•	Diamond
-Suspension type(Front)
+* Minimum ground clearance
+
+  180 mm
+
+* Fuel tank capacity
+
+  7.6L
+
+* Engine oil capacity
+
+  1.10L
+
+* Seat height
+
+  805 mm
+
+### CHASSIS
+
+* Frame type
+
+  Diamond
+
+* Suspension type(Front)
 •	Telescopic fork
 Suspension type(Rear)
 •	Swingarm
